@@ -1,0 +1,57 @@
+# Git Commands for Drive by Words Repository
+
+## ⚠️ IMPORTANT: Run these commands from the drive-by-words directory!
+
+# Step 1: Navigate to the correct directory
+cd "/Users/deeppatel/Library/Mobile Documents/com~apple~CloudDocs/Academics/UTS/Sem 4/Reinforcement Learning/Assignment3/DriveByWords_Updated/drive-by-words"
+
+# Step 2: Check git status
+git status
+
+# Step 3: Add all files (if not already added)
+git add .
+
+# Step 4: Commit your code
+git commit -m "Initial commit: Drive by Words - AI Conversational Driving System
+
+- Implemented 3 driving modes (Aggressive, Careful, Efficient)
+- Integrated OpenAI GPT-4 chatbot for natural language control
+- Created beautiful modern Gradio UI with split-screen layout
+- Added trained PPO model integration
+- Comprehensive documentation and guides
+- Lazy loading for fast UI startup"
+
+# Step 5: Create a new repository on GitHub
+# Go to: https://github.com/new
+# Repository name: drive-by-words
+# Description: AI-Powered Conversational Autonomous Driving with Reinforcement Learning
+# Public/Private: Your choice
+# DON'T initialize with README, .gitignore, or license (we already have them)
+
+# Step 6: Add remote (replace 'yourusername' with your GitHub username)
+git remote add origin https://github.com/yourusername/drive-by-words.git
+
+# Step 7: Push to GitHub
+git branch -M main
+git push -u origin main
+
+# Done! Your repository is now on GitHub! 🎉
+
+# ========================================
+# Alternative: If you get errors
+# ========================================
+
+# If you get "bus error" or similar issues, try:
+
+# 1. Check if you're in the right directory
+pwd
+# Should show: .../DriveByWords_Updated/drive-by-words
+
+# 2. Reinitialize git if needed
+rm -rf .git
+git init
+git add .
+git commit -m "Initial commit"
+
+# 3. Then add remote and push as above
+
